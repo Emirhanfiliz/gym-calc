@@ -1,0 +1,20 @@
+{
+  "name": "gym-calc",
+  "version": "1.0.0",
+  "description": "Spor salonu hesaplama araçları — BMI, Vücut Tipi, Vücut Yağı, İdeal Kilo, TDEE, Su, Protein",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./bmi": "./modules/bmi.js",
+    "./body-type": "./modules/body-type.js",
+    "./body-fat": "./modules/body-fat.js",
+    "./ideal-weight": "./modules/ideal-weight.js",
+    "./tdee": "./modules/tdee.js",
+    "./water": "./modules/water.js",
+    "./protein": "./modules/protein.js"
+  },
+  "keywords": ["gym", "fitness", "bmi", "tdee", "hesaplama"],
+  "author": "Emirhanfiliz",
+  "license": "MIT"
+}
